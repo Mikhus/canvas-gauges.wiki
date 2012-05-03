@@ -68,6 +68,8 @@ Where `from` is a value to start highlight draw from, `to` - the value to which 
 
 **draw()** - draws the gauge (renders it on specified canvas)
 
+**clear()** - immediately sets the gauge value to minimal one and re-draws the gauge
+
 **setValue( {Float} value)** - sets a new value to display within the gauge. If animations is enabled - starts an animation.
 
 **getValue()** - returns the current value on a gauge
