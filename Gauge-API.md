@@ -91,5 +91,5 @@ Examples:
 			gauge.setValue( Math.random() * 100);
 		}, 1000);
 	};
-        // draw the gauge
-        gauge.draw();
+	// draw the gauge
+	gauge.draw();
