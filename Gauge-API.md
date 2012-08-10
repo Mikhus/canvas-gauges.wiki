@@ -84,7 +84,6 @@ Where `from` is a value to start highlight draw from, `to` - the value to which 
 Examples:
 
 	var Gauge = new Gauge({ renderTo: 'canvas-id' });
-	gauge.draw();
 	// now handle initial gauge draw with onready event
 	gauge.onready = function() {
 		// and do update of gauge value each second with the random value
@@ -92,3 +91,5 @@ Examples:
 			gauge.setValue( Math.random() * 100);
 		}, 1000);
 	};
+        // draw the gauge
+        gauge.draw();
