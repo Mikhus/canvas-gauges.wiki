@@ -66,7 +66,7 @@ Where `from` is a value to start highlight draw from, `to` - the value to which 
 ## Methods
 **Gauge( {Object} options)** - constructor. Takes configuration options as an argument. Configuration options are described above.
 
-** updateConfig( {Object} config) - updates the gauge config and re-initialize the gauge. Config object allows to pass config changes partially. For example, if you want to change dynamically only with and height of the gauge canvas it can be done as follows: gauge.updateConfig({ width: 300, height: 300 });
+**updateConfig( {Object} config)** - updates the gauge config and re-initialize the gauge. Config object allows to pass config changes partially. For example, if you want to change dynamically only with and height of the gauge canvas it can be done as follows: gauge.updateConfig({ width: 300, height: 300 });
 
 **draw()** - draws the gauge (renders it on specified canvas)
 
