@@ -65,7 +65,7 @@ Most of configuration attributes relies to their similar configuration propertie
 
 **data-highlights** Sets an array of ticks highlights should be used with the gauge. Each highlight element consists of "from value", "to value" and "color" separated by at least one space character. Highligh elements are separated by "," (comma). For example, "0 30 #eee, 30 60 #ccc, 60 90 #aaa" defines three highlight areas. First one from value 0 to value 30 with color #eee, second one from value 30 to value 60 with color #ccc and the last one from value 60 to value 90 with color #aaa
 
-**data-onready** Defines an onready event for the gauge. it is should be a javascript code.
+**data-onready** Defines an onready event for the gauge. It is should be a JavaScript code.
 
 **width** Defines a gauge width
 
@@ -86,7 +86,7 @@ You can easily access in your script the gauge objects by it's id, like:
 
     Gauge.Collection.get('g1').setValue( 54.3);
 
-As you see the third gauge does not have an id. By the way it could be accesses via index (you should be assured about the number of gauges on a page and their order to get an appropriate object):
+As you see the third gauge does not have an id. By the way it could be accessed via index (you should be assured about the number of gauges on a page and their order to get an appropriate object):
 
     Gauge.Collection.get(2).setValue( 58.9);
 
