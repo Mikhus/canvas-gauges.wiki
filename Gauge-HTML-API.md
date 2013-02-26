@@ -23,6 +23,8 @@ Most of configuration attributes relies to their similar configuration propertie
 
 **data-type** Should be set to "canv-gauge" to be rendered.
 
+**data-value** Sets the value gauge should be rendered with.
+
 **data-title** Sets the gauge title value. Normally any string you like
 
 **data-min-value** Minimal (low) value of the gauge
