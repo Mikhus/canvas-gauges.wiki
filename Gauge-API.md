@@ -2,7 +2,7 @@
 
 Canvas gauge allows to implement various customizable gauges on an HTML page within <canvas> element. It does not require any other external library like jQuery or something. BTW by using the library it's easy to create plugins for such kind of the tools.
 
-Instead of using JavaScript API the gauge could be easily configured via plain HTML definition. To learn how to do that, please, refer [Gauge HTML API](Gauge-HTML-API) instead.
+Instead of using JavaScript API the gauge could be easily configured via plain HTML definition. To learn how to do that, please, refer [Gauge HTML API](Gauge-HTML-API).
 
 ## Configuration Options
 
