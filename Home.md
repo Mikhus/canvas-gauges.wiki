@@ -2,7 +2,8 @@ Welcome to the canv-gauge wiki!
 
 ###Available articles:
 
- * [Canvas gauge API](wiki/Gauge-API).
+ * [Canvas gauge JS API](wiki/Gauge-API).
+ * [Canvas gauge HTML API](wiki/Gauge-HTML-API).
 
 ###Examples
 
