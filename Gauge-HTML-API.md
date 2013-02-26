@@ -19,7 +19,7 @@ For more detailed example, please, see [example-html-gauge.html](https://raw.git
 
 ## Gauge configuration attributes:
 
-Most of configuration attributes relies to their similar configuration properties in JS API.
+Most of configuration attributes relies to their similar configuration properties in [JS API](wiki/Gauge-API).
 
 **data-type** Should be set to "canv-gauge" to be rendered.
 
