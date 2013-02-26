@@ -8,4 +8,5 @@ Welcome to the canv-gauge wiki!
 ###Examples
 
   * [Simple example of use](http://smart-ip.net/gauge.html)
+  * [Simple HTML example of use](wiki/example-html)
   * [Internet speed] (http://smart-ip.net/speed-test) checker as a real example (Chrome, Opera, Firefox)
