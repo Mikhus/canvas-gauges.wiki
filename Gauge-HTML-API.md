@@ -8,7 +8,7 @@ Initially it is required to include gauge.js script in a head of the HTML docume
     <html>
     <head>
       <title>Simple HTML5 Canvas Gauge Example</title>
-      <script src="https://raw.github.com/Mikhus/canv-gauge/master/gauge.js"></script>
+      <script src="https://raw.github.com/Mikhus/canv-gauge/master/gauge.min.js"></script>
     </head>
     <body>
       <canvas data-type="canv-gauge"></canvas>
