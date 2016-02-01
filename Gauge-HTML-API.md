@@ -63,7 +63,59 @@ Most of configuration attributes relies to their similar configuration propertie
 
 **data-colors-needle* Sets a color for needle drawing. As far as needle allows start and end colors, them could be specified both separated by at least one space character. For example, "rgba(240, 128, 128, 1) rgba(255, 160, 122, .9)" or "#f00 #00f".
 
+**data-colors-needle-start* Sets a color for the needle start. Instad of the "data-colors-needle" we can use also this attribute to specify the color for the needle start. By default is: "rgba(240, 128, 128, 1)"
+
+**data-colors-needle-end* Sets a color for the needle end. Instad of the "data-colors-needle" we can use also this attribute to specify the color for the needle end. By default is: "rgba(255, 160, 122, .9)"
+
+**data-colors-needle-shadowup* Sets a color for the needle shadow up. By default is: "rgba(2, 255, 255, 0.2)"
+
+**data-colors-needle-shadowdown* Sets a color for the needle shadow down. By default is: "rgba(188, 143, 143, 0.45)"
+
+**data-colors-needle-circle-outerstart* Sets a color for the start of the needle outer circle. By default is: "#f0f0f0"
+
+**data-colors-needle-circle-outerend* Sets a color for the end of the needle outer circle. By default is: "#ccc"
+
+**data-colors-needle-circle-innerstart* Sets a color for the start of the needle inner circle. By default is: "#e8e8e8"
+
+**data-colors-needle-circle-innerend* Sets a color for the end of the needle inner circle. By default is: "#f5f5f5"
+
+**data-colors-valuebox-rectstart* Sets a color for the start of the gauge's value box rect. By default is: "#888"
+
+**data-colors-valuebox-rectend* Sets a color for the end of the gauge's value box rect. By default is: "#666"
+
+**data-colors-valuebox-background* Sets a color for the background of the gauge's value box rect. By default is: "#babab2"
+
+**data-colors-valuebox-shadow* Sets a color for the shadow of the gauge's value box rect. By default is: "rgba(0, 0, 0, 1)"
+
+**data-colors-valuetext-foreground* Sets a color for the foreground of the gauge's value text. By default is: "#444"
+
+**data-colors-valuetext-shadow* Sets a color for the shadow of the gauge's value text. By default is: "rgba(0, 0, 0, 0.3)"
+
+**data-colors-circle-shadow* Sets a color for the gauge's outer circle shadow. By default is: "#ddd"
+
+**data-colors-circle-outerstart* Sets a color for the start of the gauge's outer circle. By default is: "#ddd"
+
+**data-colors-circle-outerend* Sets a color for the end of the gauge's outer circle. By default is: "#aaa"
+
+**data-colors-circle-middlestart* Sets a color for the start of the gauge's middle circle. By default is: "#eee"
+
+**data-colors-circle-middleend* Sets a color for the end of the gauge's middle circle. By default is: "#eee"
+
+**data-colors-circle-innerstart* Sets a color for the start of the gauge's inner circle. By default is: "#fafafa"
+
+**data-colors-circle-innerend* Sets a color for the end of the gauge's inner circle. By default is: "#ccc"
+
 **data-highlights** Sets an array of ticks highlights should be used with the gauge. Each highlight element consists of "from value", "to value" and "color" separated by at least one space character. Highligh elements are separated by "," (comma). For example, "0 30 #eee, 30 60 #ccc, 60 90 #aaa" defines three highlight areas. First one from value 0 to value 30 with color #eee, second one from value 30 to value 60 with color #ccc and the last one from value 60 to value 90 with color #aaa
+
+**data-circles-outervisible** Determine if the gauge's outer circle is visible or not. By default is: "true"
+
+**data-circles-middlevisible** Determine if the gauge's middle circle is visible or not. By default is: "true"
+
+**data-circles-innervisible** Determine if the gauge's inner circle is visible or not. By default is: "true"
+
+**data-valuebox-visible** Determine if the gauge's value box is visible or not. By default is: "true"
+
+**data-valuetext-visible** Determine if the gauge's value text is visible or not. Note if this attribute is "false" then the value box is also hide, in other words, the "data-valuebox-visible" value is ignored. By default is: "true"
 
 **data-onready** Defines an onready event for the gauge. It is should be a JavaScript code.
 
