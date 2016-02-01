@@ -1,6 +1,6 @@
 #Canvas Gauge API
 
-Canvas gauge allows to implement various customizable gauges on an HTML page within <canvas> element. It does not require any other external library like jQuery or something. BTW by using the library it's easy to create plugins for such kind of the tools.
+Canvas gauge allows to implement various customizable gauges on an HTML page within <canvas> element. It does not require any other external library like jQuery or something. BTW by using the library it's easy to create plugins for such kind of the tools, for example, we can found an [AngularJS directive](https://github.com/dec/angular-canvas-gauge/) build on top of canv-gauge.
 
 Instead of using JavaScript API the gauge could be easily configured via plain HTML definition. To learn how to do that, please, refer [Gauge HTML API](Gauge-HTML-API).
 
@@ -51,19 +51,69 @@ Examples:
 
 **colors** - {Object} - the colors to use on a different gauge parts when drawing. Could be specified in hex ('#000000' - '#ffffff') or RGB with/without the alpha channel.  Defaults are:
 
-	plate      : '#fff',
-	majorTicks : '#444',
-	minorTicks : '#666',
-	title      : '#888',
-	units      : '#888',
-	numbers    : '#444',
-	needle     : { start : 'rgba(240, 128, 128, 1)', end : 'rgba(255, 160, 122, .9)' }
+	plate: '#fff',
+	majorTicks: '#444',
+	minorTicks: '#666',
+	title: '#888',
+	units: '#888',
+	numbers: '#444',
+	needle: {
+		start: 'rgba(240, 128, 128, 1)',
+		end: 'rgba(255, 160, 122, .9)',
+		circle: {
+		  outerStart: '#f0f0f0',
+		  outerEnd: '#ccc',
+		  innerStart: '#e8e8e8',
+		  innerEnd: '#f5f5f5'
+		},
+		shadowUp: 'rgba(2, 255, 255, 0.2)',
+		shadowDown: 'rgba(188, 143, 143, 0.45)'
+	},
+	valueBox: {
+		rectStart: '#888',
+		rectEnd: '#666',
+		background: '#babab2',
+		shadow: 'rgba(0, 0, 0, 1)'
+	},
+	valueText: {
+		foreground: '#444',
+		shadow: 'rgba(0, 0, 0, 0.3)'
+	},
+	circle: {
+		shadow: 'rgba(0, 0, 0, 0.5)',
+		outerStart: '#ddd',
+		outerEnd: '#aaa',
+		middleStart: '#eee',
+		middleEnd: '#f0f0f0',
+		innerStart: '#fafafa',
+		innerEnd: '#ccc'
+	}
 
 **highlights** - {Array} - an array of highlights colors which could be drawn on a gauge bar. If specified as an empty array or false will not be drawn. By default is:
 
 `[{ from: 20, to: 60, color: '#eee' }, { from: 60, to: 80, color: '#ccc' }, { from: 80, to: 100, color: '#999' }]`
 
 Where `from` is a value to start highlight draw from, `to` - the value to which highlight draw to, `color` - the color to use.
+
+**circles** - {Object} - used to determine the visibility of the gauge's outer, middle and inner circles, which are drawn outside the gauge's major ticks. We can hide one or all of these circles as we wanted. By default all circles are visibles, that is:
+
+	circles: {
+		outerVisible: true,
+		middleVisible: true,
+		innerVisible: true
+	}
+
+**valueBox** - {Object} - right now this allow us to shown or hide the gauge's value box. We can show the gauge's value text but hide the box (see below). By default is:
+
+	valueBox: {
+		visible: true
+	}
+
+**valueText** - {Object} - this allow us to shown or hide the gauge's value text. Note if we hide the value text also the value box (see above) are hidden. By default is:
+
+	valueText: {
+		visible: true
+	}
 
 ## Methods
 **Gauge( {Object} options)** - constructor. Takes configuration options as an argument. Configuration options are described above.
