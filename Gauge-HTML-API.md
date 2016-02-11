@@ -117,6 +117,24 @@ Most of configuration attributes relies to their similar configuration propertie
 
 **data-valuetext-visible** Determine if the gauge's value text is visible or not. Note if this attribute is "false" then the value box is also hide, in other words, the "data-valuebox-visible" value is ignored. By default is: "true"
 
+**data-ticksangle** Defines max angle used for the ticks drawing (270 by default, if to pass 360 ticks will be drawn on entire circle).
+
+**data-startangle** Defines which angle should be treated as zero-value angle (default is 45)
+
+**data-needle-type** Defines how the needle should look like. Allowed: "arrow", "line". Default is "arrow"
+
+**data-needle-circle-inner** Defines if it is required to draw inner circle for the needle (values are "true" or "false")
+
+**data-needle-circle-outer** Defines if it is required to draw outer circle for the needle (values are "true" or "false")
+
+**data-needle-circle-size** Defines max outer circle size for the needle in percents (default is "10")
+
+**data-needle-start** Defines where the needle should start (only for needle-type="line"). This is value in percent of the entire gauge radius. Default is "0"
+
+**data-needle-end** Defines where the needle should end (works for both needle types). This is value in percent of the entire gauge radius. Default is "77"
+
+**data-needle-width** - Max width of the needle. Default is "4"
+
 **data-onready** Defines an onready event for the gauge. It is should be a JavaScript code.
 
 **width** Defines a gauge width
