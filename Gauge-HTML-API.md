@@ -49,6 +49,8 @@ Most of configuration attributes relies to their similar configuration propertie
 
 **data-animation-fn** Defines an animation function for the needle. Should be a string with function name or code with function definition. Available string functions are: 'linear', 'quad', 'quint', 'cycle', 'bounce', 'elastic'. If you want to define your own animation function set the value to, for example, "function( p) { return Math.pow( p, 3) }", which will make a cubic animation of the needle.
 
+**data-update-value-on-animation** Specifies if value should be constantly updated during needle animation. By default is `'false'`.
+
 **data-colors-plate** Sets the color of the gauge plate. Color should be defined in hexadecimal or rgb format (#fff or #ffffff or rgb(255, 255, 255)).
 
 **data-colors-major-ticks** Sets a color for major ticks drawing
