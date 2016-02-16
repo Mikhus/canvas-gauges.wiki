@@ -36,6 +36,8 @@ gauge.draw();
 
 **valueFormat** - {Object} - specify how the value should be displayed. It is possible to specify an integer part of the value and the decimal part. By default is `{ int : 3, dec : 2 }`
 
+**updateValueOnAnimation** - {Boolean} - specifies if value should be constantly updated during needle animation, by default is `false`.
+
 **glow** - {Boolean} - indicates if shadow glow should be drawn for gauge plate or not
 
 **animation** - {Object} - Gauge needle animation config. Handles three options - delay, duration and animate function.
