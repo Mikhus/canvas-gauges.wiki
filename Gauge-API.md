@@ -41,15 +41,14 @@ gauge.draw();
 **glow** - {Boolean} - indicates if shadow glow should be drawn for gauge plate or not
 
 **animation** - {Object} - Gauge needle animation config. Handles three options - delay, duration and animate function.
-  * delay  - {Integer} milliseconds
   * duration - {Integer} milliseconds - total number of animation duration
   * fn - {String|Function} - animation function to use. Possible string values are 'linear', 'quad', 'quint', 'cycle', 'bounce', 'elastic'. If requires to implement another animation behavior - animation function itself could be provided instead of string value. This function takes one argument 'progress' which is a numeric value between 0 and 1. This function is called on each animation iteration to calculate the  value for needle should be set on current iteration.
 
 Examples:
 
 `animation : false /* no animation is used to display value on a gauge */`
-`animation : { delay : 10, duration : 400, fn : 'elastic' }`
-`animation : { delay : 10, duration : 400, fn : function( p) { return Math.pow( p, 3) } /* cubic animation implementation */ }`
+`animation : { duration : 400, fn : 'elastic' }`
+`animation : { duration : 400, fn : function( p) { return Math.pow( p, 3) } /* cubic animation implementation */ }`
 
 **colors** - {Object} - the colors to use on a different gauge parts when drawing. Could be specified in hex ('#000000' - '#ffffff') or RGB with/without the alpha channel.  Defaults are:
 
