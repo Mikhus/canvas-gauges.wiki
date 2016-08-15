@@ -43,8 +43,6 @@ Most of configuration attributes relies to their similar configuration propertie
 
 **data-glow** Turns on/off gauge glow effect. Possible values are "true" or "false".
 
-**data-animation-delay** Sets a needle animation delay to a given number of milliseconds.
-
 **data-animation-duration** Sets overall needle animation duration to a given number of milliseconds.
 
 **data-animation-fn** Defines an animation function for the needle. Should be a string with function name or code with function definition. Available string functions are: 'linear', 'quad', 'quint', 'cycle', 'bounce', 'elastic'. If you want to define your own animation function set the value to, for example, "function( p) { return Math.pow( p, 3) }", which will make a cubic animation of the needle.
