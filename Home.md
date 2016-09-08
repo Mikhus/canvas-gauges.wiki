@@ -1,5 +1,7 @@
 Welcome to the canv-gauge wiki!
 
+**ATTENTION** This wiki is for canvas gauges v1.x.x. Documentation for upcoming version 2.0.0 is available [here](http://canvas-gauges.com).
+
 ###Available articles:
 
  * [Canvas gauge JS API](wiki/Gauge-API).
