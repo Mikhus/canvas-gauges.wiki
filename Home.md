@@ -1,6 +1,6 @@
 Welcome to the canv-gauge wiki!
 
-**ATTENTION** This wiki is for canvas gauges v1. Documentation for version 2+ is available [here](https://canvas-gauges.com).
+> **ATTENTION** This wiki is for canvas gauges v1. Documentation for version 2+ is available [here](https://canvas-gauges.com).
 
 ###Available articles:
 
