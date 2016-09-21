@@ -1,5 +1,7 @@
 # Gauge HTML API
 
+**ATTENTION** This wiki is for canvas gauges v1. Documentation for version 2+ is available [here](https://canvas-gauges.com).
+
 Gauge can be simply configured by using an HTML definition only. All configuration could be done simply with data-* attributes.
 
 Initially it is required to include gauge.js script in a head of the HTML document. Then each canvas element having data-type attribute set to "canv-gauge" will be automatically rendered to a gauge. Here is an example:
