@@ -1,5 +1,7 @@
 #Canvas Gauge API
 
+**ATTENTION** This wiki is for canvas gauges v1. Documentation for version 2+ is available [here](https://canvas-gauges.com).
+
 Canvas gauge allows to implement various customizable gauges on an HTML page within <canvas> element. It does not require any other external library like jQuery or something. BTW by using the library it's easy to create plugins for such kind of the tools, for example, we can found an [AngularJS directive](https://github.com/dec/angular-canvas-gauge/) build on top of canv-gauge.
 
 Instead of using JavaScript API the gauge could be easily configured via plain HTML definition. To learn how to do that, please, refer [Gauge HTML API](Gauge-HTML-API).
