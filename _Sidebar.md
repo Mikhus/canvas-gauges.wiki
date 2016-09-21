@@ -1,0 +1,3 @@
+ - [V2 User Guide](https://canvas-gauges.com/documentation/user-guide/)
+ - [V2 API Docs](https://canvas-gauges.com/documentation/api/)
+ - [V2 Examples](https://canvas-gauges.com/documentation/examples/)
