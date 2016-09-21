@@ -1,6 +1,6 @@
 # Gauge HTML API
 
-**ATTENTION** This wiki is for canvas gauges v1. Documentation for version 2+ is available [here](https://canvas-gauges.com).
+> **ATTENTION** This wiki is for canvas gauges v1. Documentation for version 2+ is available [here](https://canvas-gauges.com).
 
 Gauge can be simply configured by using an HTML definition only. All configuration could be done simply with data-* attributes.
 
